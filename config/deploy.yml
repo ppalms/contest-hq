@@ -37,6 +37,7 @@ proxy:
   run:
     http_port: 8080
     https_port: 8443
+    version: v0.10.5
     publish: true
     bind_ips:
       - 127.0.0.1
